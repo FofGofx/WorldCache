@@ -129,13 +129,15 @@ Our work is built upon [WorldScore](https://github.com/haoyi-duan/WorldScore.git
 If you find this work useful in your research, please consider citing:
 
 ```bibtex
-@misc{feng2026worldcacheacceleratingworldmodels,
-      title={WorldCache: Accelerating World Models for Free via Heterogeneous Token Caching}, 
-      author={Weilun Feng and Guoxin Fan and Haotong Qin and Chuanguang Yang and Mingqiang Wu and Yuqi Li and Xiangqi Li and Zhulin An and Libo Huang and Dingrui Wang and Longlong Liao and Michele Magno and Yongjun Xu},
-      year={2026},
-      eprint={2603.06331},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2603.06331}, 
+@inproceedings{feng2026worldcache,
+  title     = {{WorldCache}: Accelerating World Models for Free via Heterogeneous Token Caching},
+  author    = {Feng, Weilun and Fan, Guoxin and Qin, Haotong and Wu, Mingqiang and Li, Yuqi and Li, Xiangqi and An, Zhulin and Huang, Libo and Wang, Dingrui and Liao, Longlong and Magno, Michele and Xu, Yongjun and Yang, Chuanguang},
+  booktitle = {Proceedings of the 43rd International Conference on Machine Learning},
+  series    = {Proceedings of Machine Learning Research},
+  volume    = {306},
+  pages     = {30040--30065},
+  year      = {2026},
+  publisher = {PMLR},
+  url       = {https://proceedings.mlr.press/v306/feng26d.html}
 }
 ```
